@@ -10,7 +10,7 @@ import { WishlistPage } from "./pages/WishlistPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
 import { AuthPage } from "./pages/AuthPage";
 import { RequireAuth } from "./hooks/useAuth";
-
+ 
 export default function App() {
     return (
         <div className="app-container">
