@@ -162,4 +162,7 @@ export const RequireAuth: React.FC<{ children: React.ReactNode }> = ({
         if (!loading && !user) navigate("/auth?mode=login", { replace: true });
     }, [loading, user, navigate]);
     return loading || !user ? null : <>{children}</>;
-};
+};  
+//Custom hooks for better logic 
+
+
